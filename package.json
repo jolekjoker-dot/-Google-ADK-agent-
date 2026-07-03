@@ -1,0 +1,7 @@
+{
+  "dependencies": {
+    "openspec": "^0.0.0",
+    "openspec-buddy": "^0.9.4",
+    "openspec-extensions": "^1.4.5"
+  }
+}
